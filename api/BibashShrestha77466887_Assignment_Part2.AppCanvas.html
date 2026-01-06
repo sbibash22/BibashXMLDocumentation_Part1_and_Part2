@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class AppCanvas | Bibash77466887 XML Documentation Part1 and Part2  </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class AppCanvas | Bibash77466887 XML Documentation Part1 and Part2  ">
+      
+      <meta name="description" content="A custom drawing canvas that works with the BOOSE interpreter. Implements the  interface and draws directly onto a . Fully tested and used in Bibash Shrestha&#39;s assignment (ID: 77466887). Supports DryRun mode for CHECK button validation without drawing.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/new/main/apiSpec/new?filename=BibashShrestha77466887_Assignment_Part2_AppCanvas.md&amp;value=---%0Auid%3A%20BibashShrestha77466887_Assignment_Part2.AppCanvas%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="Bibash77466887 XML Documentation Part1 and Part2 ">
+            Bibash77466887 XML Documentation Part1 and Part2 
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="BibashShrestha77466887_Assignment_Part2.AppCanvas">
+
+
+
+  <h1 id="BibashShrestha77466887_Assignment_Part2_AppCanvas" data-uid="BibashShrestha77466887_Assignment_Part2.AppCanvas" class="text-break">
+Class AppCanvas  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Assignment_Part2/AppCanvas.cs/#L19"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="BibashShrestha77466887_Assignment_Part2.html">BibashShrestha77466887_Assignment_Part2</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>BibashShrestha77466887_Assignment_Part2.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>A custom drawing canvas that works with the BOOSE interpreter.
+Implements the <span class="xref">BOOSE.ICanvas</span> interface and draws directly onto a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.forms.picturebox">PictureBox</a>.
+Fully tested and used in Bibash Shrestha's assignment (ID: 77466887).
+Supports <code>DryRun</code> mode for CHECK button validation without drawing.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class AppCanvas : ICanvas</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">AppCanvas</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><span class="xref">ICanvas</span></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone">object.MemberwiseClone()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+  <h2 id="BibashShrestha77466887_Assignment_Part2_AppCanvas_remarks">Remarks</h2>
+  <div class="markdown level0 remarks"><p>This class is the heart of visual output in the BOOSE interpreter.
+It provides high-quality anti-aliased rendering, proper resource management,
+and safe validation during syntax checking.</p>
+</div>
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="BibashShrestha77466887_Assignment_Part2_AppCanvas__ctor_" data-uid="BibashShrestha77466887_Assignment_Part2.AppCanvas.#ctor*"></a>
+
+  <h3 id="BibashShrestha77466887_Assignment_Part2_AppCanvas__ctor_System_Windows_Forms_PictureBox_" data-uid="BibashShrestha77466887_Assignment_Part2.AppCanvas.#ctor(System.Windows.Forms.PictureBox)">
+  AppCanvas(PictureBox)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Assignment_Part2/AppCanvas.cs/#L55"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Initializes a new instance of the <a class="xref" href="BibashShrestha77466887_Assignment_Part2.AppCanvas.html">AppCanvas</a> class.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public AppCanvas(PictureBox pb)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>pb</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.forms.picturebox">PictureBox</a></dt>
+    <dd><p>The <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.forms.picturebox">PictureBox</a> that will display the drawing. Must not be <code>null</code>.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception">ArgumentNullException</a></dt>
+    <dd><p>Thrown if <code class="paramref">pb</code> is <code>null</code>.</p>
+</dd>
+  </dl>
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="BibashShrestha77466887_Assignment_Part2_AppCanvas_DryRun_" data-uid="BibashShrestha77466887_Assignment_Part2.AppCanvas.DryRun*"></a>
+
+  <h3 id="BibashShrestha77466887_Assignment_Part2_AppCanvas_DryRun" data-uid="BibashShrestha77466887_Assignment_Part2.AppCanvas.DryRun">
+  DryRun
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Assignment_Part2/AppCanvas.cs/#L33"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>When <code>true</code>, drawing operations are skipped but position tracking and validation continue.
+Used by the CHECK button to validate syntax without modifying the canvas.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool DryRun { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd><p><code>true</code> to enable dry-run (validation only); <code>false</code> to draw normally.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Assignment_Part2_AppCanvas_PenColour_" data-uid="BibashShrestha77466887_Assignment_Part2.AppCanvas.PenColour*"></a>
+
+  <h3 id="BibashShrestha77466887_Assignment_Part2_AppCanvas_PenColour" data-uid="BibashShrestha77466887_Assignment_Part2.AppCanvas.PenColour">
+  PenColour
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Assignment_Part2/AppCanvas.cs/#L79"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the current pen color.
+Accepts any object that can be cast to <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.drawing.color">Color</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public object PenColour { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></dt>
+    <dd><p>The current drawing color.</p>
+</dd>
+  </dl>
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.invalidcastexception">InvalidCastException</a></dt>
+    <dd><p>Thrown when the assigned value cannot be converted to <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.drawing.color">Color</a>.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="BibashShrestha77466887_Assignment_Part2_AppCanvas_Xpos_" data-uid="BibashShrestha77466887_Assignment_Part2.AppCanvas.Xpos*"></a>
+
+  <h3 id="BibashShrestha77466887_Assignment_Part2_AppCanvas_Xpos" data-uid="BibashShrestha77466887_Assignment_Part2.AppCanvas.Xpos">
+  Xpos
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Assignment_Part2/AppCanvas.cs/#L65"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the current X position of the drawing pen.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int Xpos { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The current X coordinate in pixels.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Assignment_Part2_AppCanvas_Ypos_" data-uid="BibashShrestha77466887_Assignment_Part2.AppCanvas.Ypos*"></a>
+
+  <h3 id="BibashShrestha77466887_Assignment_Part2_AppCanvas_Ypos" data-uid="BibashShrestha77466887_Assignment_Part2.AppCanvas.Ypos">
+  Ypos
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Assignment_Part2/AppCanvas.cs/#L71"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the current Y position of the drawing pen.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int Ypos { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The current Y coordinate in pixels.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="BibashShrestha77466887_Assignment_Part2_AppCanvas_Circle_" data-uid="BibashShrestha77466887_Assignment_Part2.AppCanvas.Circle*"></a>
+
+  <h3 id="BibashShrestha77466887_Assignment_Part2_AppCanvas_Circle_System_Int32_System_Boolean_" data-uid="BibashShrestha77466887_Assignment_Part2.AppCanvas.Circle(System.Int32,System.Boolean)">
+  Circle(int, bool)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Assignment_Part2/AppCanvas.cs/#L184"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Draws a circle centered at the current pen position.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Circle(int radius, bool filled = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>radius</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>filled</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Assignment_Part2_AppCanvas_Clear_" data-uid="BibashShrestha77466887_Assignment_Part2.AppCanvas.Clear*"></a>
+
+  <h3 id="BibashShrestha77466887_Assignment_Part2_AppCanvas_Clear" data-uid="BibashShrestha77466887_Assignment_Part2.AppCanvas.Clear">
+  Clear()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Assignment_Part2/AppCanvas.cs/#L116"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Clears the canvas and fills it with a light gray background.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Clear()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Assignment_Part2_AppCanvas_DrawTo_" data-uid="BibashShrestha77466887_Assignment_Part2.AppCanvas.DrawTo*"></a>
+
+  <h3 id="BibashShrestha77466887_Assignment_Part2_AppCanvas_DrawTo_System_Int32_System_Int32_" data-uid="BibashShrestha77466887_Assignment_Part2.AppCanvas.DrawTo(System.Int32,System.Int32)">
+  DrawTo(int, int)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Assignment_Part2/AppCanvas.cs/#L156"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Draws a line from the current position to the target point and updates the pen position.
+Skipped during <a class="xref" href="BibashShrestha77466887_Assignment_Part2.AppCanvas.html#BibashShrestha77466887_Assignment_Part2_AppCanvas_DryRun">DryRun</a> mode.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void DrawTo(int x, int y)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>x</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>Target X coordinate.</p>
+</dd>
+    <dt><code>y</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>Target Y coordinate.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Assignment_Part2_AppCanvas_MoveTo_" data-uid="BibashShrestha77466887_Assignment_Part2.AppCanvas.MoveTo*"></a>
+
+  <h3 id="BibashShrestha77466887_Assignment_Part2_AppCanvas_MoveTo_System_Int32_System_Int32_" data-uid="BibashShrestha77466887_Assignment_Part2.AppCanvas.MoveTo(System.Int32,System.Int32)">
+  MoveTo(int, int)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Assignment_Part2/AppCanvas.cs/#L144"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Moves the pen to the specified coordinates without drawing.
+Position is updated even in <a class="xref" href="BibashShrestha77466887_Assignment_Part2.AppCanvas.html#BibashShrestha77466887_Assignment_Part2_AppCanvas_DryRun">DryRun</a> mode.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void MoveTo(int x, int y)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>x</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>Target X coordinate.</p>
+</dd>
+    <dt><code>y</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>Target Y coordinate.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Assignment_Part2_AppCanvas_Rect_" data-uid="BibashShrestha77466887_Assignment_Part2.AppCanvas.Rect*"></a>
+
+  <h3 id="BibashShrestha77466887_Assignment_Part2_AppCanvas_Rect_System_Int32_System_Int32_System_Boolean_" data-uid="BibashShrestha77466887_Assignment_Part2.AppCanvas.Rect(System.Int32,System.Int32,System.Boolean)">
+  Rect(int, int, bool)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Assignment_Part2/AppCanvas.cs/#L210"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Draws a rectangle with its top-left corner at the current pen position.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Rect(int width, int height, bool filled = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>width</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>height</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>filled</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Assignment_Part2_AppCanvas_Reset_" data-uid="BibashShrestha77466887_Assignment_Part2.AppCanvas.Reset*"></a>
+
+  <h3 id="BibashShrestha77466887_Assignment_Part2_AppCanvas_Reset" data-uid="BibashShrestha77466887_Assignment_Part2.AppCanvas.Reset">
+  Reset()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Assignment_Part2/AppCanvas.cs/#L125"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Resets the pen to position (0,0) and recreates a default black pen with rounded caps.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Reset()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Assignment_Part2_AppCanvas_Set_" data-uid="BibashShrestha77466887_Assignment_Part2.AppCanvas.Set*"></a>
+
+  <h3 id="BibashShrestha77466887_Assignment_Part2_AppCanvas_Set_System_Int32_System_Int32_" data-uid="BibashShrestha77466887_Assignment_Part2.AppCanvas.Set(System.Int32,System.Int32)">
+  Set(int, int)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Assignment_Part2/AppCanvas.cs/#L92"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Initializes or resizes the drawing surface.
+Must be called after the <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.forms.picturebox">PictureBox</a> has a valid size.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Set(int width, int height)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>width</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>Canvas width in pixels. Must be greater than 0.</p>
+</dd>
+    <dt><code>height</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>Canvas height in pixels. Must be greater than 0.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><span class="xref">BOOSEException</span></dt>
+    <dd><p>Thrown if width or height is zero or negative.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="BibashShrestha77466887_Assignment_Part2_AppCanvas_SetColour_" data-uid="BibashShrestha77466887_Assignment_Part2.AppCanvas.SetColour*"></a>
+
+  <h3 id="BibashShrestha77466887_Assignment_Part2_AppCanvas_SetColour_System_Int32_System_Int32_System_Int32_" data-uid="BibashShrestha77466887_Assignment_Part2.AppCanvas.SetColour(System.Int32,System.Int32,System.Int32)">
+  SetColour(int, int, int)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Assignment_Part2/AppCanvas.cs/#L174"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Sets the pen color using RGB values.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetColour(int red, int green, int blue)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>red</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>green</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>blue</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Assignment_Part2_AppCanvas_Tri_" data-uid="BibashShrestha77466887_Assignment_Part2.AppCanvas.Tri*"></a>
+
+  <h3 id="BibashShrestha77466887_Assignment_Part2_AppCanvas_Tri_System_Int32_System_Int32_" data-uid="BibashShrestha77466887_Assignment_Part2.AppCanvas.Tri(System.Int32,System.Int32)">
+  Tri(int, int)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Assignment_Part2/AppCanvas.cs/#L236"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Draws an upward-pointing triangle.
+Current pen position is the top-left corner of the bounding box.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Tri(int width, int height)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>width</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>height</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Assignment_Part2_AppCanvas_WriteText_" data-uid="BibashShrestha77466887_Assignment_Part2.AppCanvas.WriteText*"></a>
+
+  <h3 id="BibashShrestha77466887_Assignment_Part2_AppCanvas_WriteText_System_String_" data-uid="BibashShrestha77466887_Assignment_Part2.AppCanvas.WriteText(System.String)">
+  WriteText(string)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Assignment_Part2/AppCanvas.cs/#L258"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Draws text at the current pen position using Segoe UI 12pt.
+In <a class="xref" href="BibashShrestha77466887_Assignment_Part2.AppCanvas.html#BibashShrestha77466887_Assignment_Part2_AppCanvas_DryRun">DryRun</a> mode, text is not drawn but the pen advances.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void WriteText(string text)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>text</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Assignment_Part2_AppCanvas_getBitmap_" data-uid="BibashShrestha77466887_Assignment_Part2.AppCanvas.getBitmap*"></a>
+
+  <h3 id="BibashShrestha77466887_Assignment_Part2_AppCanvas_getBitmap" data-uid="BibashShrestha77466887_Assignment_Part2.AppCanvas.getBitmap">
+  getBitmap()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Assignment_Part2/AppCanvas.cs/#L279"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns the underlying bitmap containing the current drawing.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public object getBitmap()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+          <a href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Assignment_Part2/AppCanvas.cs/#L19" class="edit-link">Edit this page</a>
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

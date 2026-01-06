@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Namespace BibashShrestha77466887_Assignment_Part2.Commands.ControlFlow | Bibash77466887 XML Documentation Part1 and Part2  </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Namespace BibashShrestha77466887_Assignment_Part2.Commands.ControlFlow | Bibash77466887 XML Documentation Part1 and Part2  ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="Bibash77466887 XML Documentation Part1 and Part2 ">
+            Bibash77466887 XML Documentation Part1 and Part2 
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="BibashShrestha77466887_Assignment_Part2.Commands.ControlFlow">
+
+  <h1 id="BibashShrestha77466887_Assignment_Part2_Commands_ControlFlow" data-uid="BibashShrestha77466887_Assignment_Part2.Commands.ControlFlow" class="text-break">Namespace BibashShrestha77466887_Assignment_Part2.Commands.ControlFlow</h1>
+  <div class="markdown level0 summary"></div>
+  <div class="markdown level0 conceptual"></div>
+  <div class="markdown level0 remarks"></div>
+
+    <h3 id="classes">
+Classes
+</h3>
+    <dl class="jumplist">
+      <dt><a class="xref" href="BibashShrestha77466887_Assignment_Part2.Commands.ControlFlow.ElseCommand.html">ElseCommand</a></dt>
+      <dd><p>Executes the BOOSE <code>else</code> command.
+Represents the alternative execution path of an <code>if</code> statement
+when the evaluated condition is false.
+Handles correct program counter redirection based on the result
+of the corresponding <code>if</code> command.
+Developed by <strong>Bibash Shrestha - Student ID: 77466887</strong></p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="BibashShrestha77466887_Assignment_Part2.Commands.ControlFlow.EndCommand.html">EndCommand</a></dt>
+      <dd><p>Represents a placeholder BOOSE <code>end</code> command.
+This command exists solely so the command factory and parser
+can create a valid command instance when encountering the keyword
+<code>end</code> during parsing.
+The <a class="xref" href="BibashShrestha77466887_Assignment_Part2.UnrestrictedParser.html">UnrestrictedParser</a> later replaces this placeholder
+with the appropriate concrete end command
+(e.g. <code>end if</code>, <code>end while</code>, <code>end for</code>).
+Developed by <strong>Bibash Shrestha - Student ID: 77466887</strong></p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="BibashShrestha77466887_Assignment_Part2.Commands.ControlFlow.EndForCommand.html">EndForCommand</a></dt>
+      <dd><p>Executes the BOOSE <code>end for</code> command.
+Marks the end of a <code>for</code> loop, increments the loop variable,
+and transfers execution control back to the corresponding
+<code>for</code> command for the next iteration.
+IMPORTANT: With the current <a class="xref" href="BibashShrestha77466887_Assignment_Part2.UnrestrictedStoredProgram.html#BibashShrestha77466887_Assignment_Part2_UnrestrictedStoredProgram_Run">Run()</a>
+implementation, execution jumps back to the <code>for</code> line
+itself (not <code>ForLine - 1</code>).
+Developed by <strong>Bibash Shrestha - Student ID: 77466887</strong></p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="BibashShrestha77466887_Assignment_Part2.Commands.ControlFlow.EndIfCommand.html">EndIfCommand</a></dt>
+      <dd><p>Executes the BOOSE <code>end if</code> command.
+Marks the logical end of an <code>if</code>/<code>else</code> control block.
+Execution naturally continues to the next instruction after
+the conditional block.
+Developed by <strong>Bibash Shrestha - Student ID: 77466887</strong></p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="BibashShrestha77466887_Assignment_Part2.Commands.ControlFlow.EndWhileCommand.html">EndWhileCommand</a></dt>
+      <dd><p>Executes the BOOSE <code>end while</code> command.
+Marks the end of a <code>while</code> loop and causes execution
+to jump back to the corresponding <code>while</code> command
+so that the loop condition can be re-evaluated.
+Developed by <strong>Bibash Shrestha - Student ID: 77466887</strong></p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="BibashShrestha77466887_Assignment_Part2.Commands.ControlFlow.ForCommand.html">ForCommand</a></dt>
+      <dd><p>Executes the BOOSE <code>for</code> command.
+Implements an unrestricted FOR loop supporting positive and negative steps,
+variables, and full expressions for start, end, and step values.
+Designed to work correctly with <a class="xref" href="BibashShrestha77466887_Assignment_Part2.UnrestrictedStoredProgram.html#BibashShrestha77466887_Assignment_Part2_UnrestrictedStoredProgram_Run">Run()</a>,
+where the program counter advances only if no explicit jump occurs.
+Includes safeguards to prevent infinite loops.
+Developed by <strong>Bibash Shrestha - Student ID: 77466887</strong></p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="BibashShrestha77466887_Assignment_Part2.Commands.ControlFlow.IfCommand.html">IfCommand</a></dt>
+      <dd><p>Executes the BOOSE <code>if</code> command.
+Evaluates a conditional expression and controls execution flow
+by branching to either the <code>then</code> block, <code>else</code> block,
+or the statement following <code>end if</code>.
+Uses <span class="xref">BibashShrestha77466887_Assignment_Part2.Commands.ControlFlow.ConditionEvaluator</span> to support comparisons,
+logical operators, variables, and expressions.
+Developed by <strong>Bibash Shrestha - Student ID: 77466887</strong></p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="BibashShrestha77466887_Assignment_Part2.Commands.ControlFlow.WhileCommand.html">WhileCommand</a></dt>
+      <dd><p>Executes the BOOSE <code>while</code> command.
+Repeatedly evaluates a conditional expression and executes the loop body
+while the condition remains true.
+Uses <span class="xref">BibashShrestha77466887_Assignment_Part2.Commands.ControlFlow.ConditionEvaluator</span> to support variables, expressions,
+and logical/comparison operators.
+Includes iteration limits to prevent infinite loops.
+IMPORTANT: This class does NOT inherit from <code>BOOSE.While</code>
+because the base class is restricted.
+Developed by <strong>Bibash Shrestha - Student ID: 77466887</strong></p>
+</dd>
+    </dl>
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

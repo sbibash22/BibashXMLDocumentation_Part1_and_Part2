@@ -1,0 +1,1011 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class AppCanvasTests | Bibash77466887 XML Documentation Part1 and Part2  </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class AppCanvasTests | Bibash77466887 XML Documentation Part1 and Part2  ">
+      
+      <meta name="description" content="Unit tests for AppCanvas. Tests canvas initialization, DryRun mode, and drawing operations. Developed by Bibash Shrestha - Student ID: 77466887">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/new/main/apiSpec/new?filename=BibashShrestha77466887_Part1_Test_AppCanvasTests.md&amp;value=---%0Auid%3A%20BibashShrestha77466887_Part1_Test.AppCanvasTests%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="Bibash77466887 XML Documentation Part1 and Part2 ">
+            Bibash77466887 XML Documentation Part1 and Part2 
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests">
+
+
+
+  <h1 id="BibashShrestha77466887_Part1_Test_AppCanvasTests" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests" class="text-break">
+Class AppCanvasTests  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Part1_Test/AppCanvasTest.cs/#L15"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="BibashShrestha77466887_Part1_Test.html">BibashShrestha77466887_Part1_Test</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>BibashShrestha77466887_Part1_Test.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Unit tests for AppCanvas.
+Tests canvas initialization, DryRun mode, and drawing operations.
+Developed by Bibash Shrestha - Student ID: 77466887</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestClass]
+public class AppCanvasTests</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">AppCanvasTests</span></div>
+    </dd>
+  </dl>
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone">object.MemberwiseClone()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="BibashShrestha77466887_Part1_Test_AppCanvasTests_AppCanvas_Initialization_SetsDefaultValues_" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.AppCanvas_Initialization_SetsDefaultValues*"></a>
+
+  <h3 id="BibashShrestha77466887_Part1_Test_AppCanvasTests_AppCanvas_Initialization_SetsDefaultValues" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.AppCanvas_Initialization_SetsDefaultValues">
+  AppCanvas_Initialization_SetsDefaultValues()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Part1_Test/AppCanvasTest.cs/#L43"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+public void AppCanvas_Initialization_SetsDefaultValues()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Part1_Test_AppCanvasTests_AppCanvas_NullPictureBox_ThrowsException_" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.AppCanvas_NullPictureBox_ThrowsException*"></a>
+
+  <h3 id="BibashShrestha77466887_Part1_Test_AppCanvasTests_AppCanvas_NullPictureBox_ThrowsException" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.AppCanvas_NullPictureBox_ThrowsException">
+  AppCanvas_NullPictureBox_ThrowsException()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Part1_Test/AppCanvasTest.cs/#L35"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+[ExpectedException(typeof(ArgumentNullException))]
+public void AppCanvas_NullPictureBox_ThrowsException()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Part1_Test_AppCanvasTests_Circle_NegativeRadius_ThrowsException_" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.Circle_NegativeRadius_ThrowsException*"></a>
+
+  <h3 id="BibashShrestha77466887_Part1_Test_AppCanvasTests_Circle_NegativeRadius_ThrowsException" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.Circle_NegativeRadius_ThrowsException">
+  Circle_NegativeRadius_ThrowsException()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Part1_Test/AppCanvasTest.cs/#L195"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+[ExpectedException(typeof(BOOSEException))]
+public void Circle_NegativeRadius_ThrowsException()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Part1_Test_AppCanvasTests_Circle_ValidRadius_Succeeds_" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.Circle_ValidRadius_Succeeds*"></a>
+
+  <h3 id="BibashShrestha77466887_Part1_Test_AppCanvasTests_Circle_ValidRadius_Succeeds" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.Circle_ValidRadius_Succeeds">
+  Circle_ValidRadius_Succeeds()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Part1_Test/AppCanvasTest.cs/#L217"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+public void Circle_ValidRadius_Succeeds()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Part1_Test_AppCanvasTests_Circle_ZeroRadius_ThrowsException_" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.Circle_ZeroRadius_ThrowsException*"></a>
+
+  <h3 id="BibashShrestha77466887_Part1_Test_AppCanvasTests_Circle_ZeroRadius_ThrowsException" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.Circle_ZeroRadius_ThrowsException">
+  Circle_ZeroRadius_ThrowsException()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Part1_Test/AppCanvasTest.cs/#L206"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+[ExpectedException(typeof(BOOSEException))]
+public void Circle_ZeroRadius_ThrowsException()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Part1_Test_AppCanvasTests_Cleanup_" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.Cleanup*"></a>
+
+  <h3 id="BibashShrestha77466887_Part1_Test_AppCanvasTests_Cleanup" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.Cleanup">
+  Cleanup()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Part1_Test/AppCanvasTest.cs/#L29"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestCleanup]
+public void Cleanup()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Part1_Test_AppCanvasTests_Clear_AfterSet_Succeeds_" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.Clear_AfterSet_Succeeds*"></a>
+
+  <h3 id="BibashShrestha77466887_Part1_Test_AppCanvasTests_Clear_AfterSet_Succeeds" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.Clear_AfterSet_Succeeds">
+  Clear_AfterSet_Succeeds()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Part1_Test/AppCanvasTest.cs/#L316"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+public void Clear_AfterSet_Succeeds()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Part1_Test_AppCanvasTests_DrawTo_DryRunMode_DoesNotDraw_" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.DrawTo_DryRunMode_DoesNotDraw*"></a>
+
+  <h3 id="BibashShrestha77466887_Part1_Test_AppCanvasTests_DrawTo_DryRunMode_DoesNotDraw" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.DrawTo_DryRunMode_DoesNotDraw">
+  DrawTo_DryRunMode_DoesNotDraw()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Part1_Test/AppCanvasTest.cs/#L120"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+public void DrawTo_DryRunMode_DoesNotDraw()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Part1_Test_AppCanvasTests_DrawTo_UpdatesPosition_" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.DrawTo_UpdatesPosition*"></a>
+
+  <h3 id="BibashShrestha77466887_Part1_Test_AppCanvasTests_DrawTo_UpdatesPosition" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.DrawTo_UpdatesPosition">
+  DrawTo_UpdatesPosition()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Part1_Test/AppCanvasTest.cs/#L106"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+public void DrawTo_UpdatesPosition()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Part1_Test_AppCanvasTests_DryRun_SetToTrue_PreventsDrawing_" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.DryRun_SetToTrue_PreventsDrawing*"></a>
+
+  <h3 id="BibashShrestha77466887_Part1_Test_AppCanvasTests_DryRun_SetToTrue_PreventsDrawing" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.DryRun_SetToTrue_PreventsDrawing">
+  DryRun_SetToTrue_PreventsDrawing()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Part1_Test/AppCanvasTest.cs/#L300"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+public void DryRun_SetToTrue_PreventsDrawing()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Part1_Test_AppCanvasTests_MoveTo_UpdatesPosition_" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.MoveTo_UpdatesPosition*"></a>
+
+  <h3 id="BibashShrestha77466887_Part1_Test_AppCanvasTests_MoveTo_UpdatesPosition" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.MoveTo_UpdatesPosition">
+  MoveTo_UpdatesPosition()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Part1_Test/AppCanvasTest.cs/#L95"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+public void MoveTo_UpdatesPosition()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Part1_Test_AppCanvasTests_Rect_NegativeHeight_ThrowsException_" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.Rect_NegativeHeight_ThrowsException*"></a>
+
+  <h3 id="BibashShrestha77466887_Part1_Test_AppCanvasTests_Rect_NegativeHeight_ThrowsException" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.Rect_NegativeHeight_ThrowsException">
+  Rect_NegativeHeight_ThrowsException()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Part1_Test/AppCanvasTest.cs/#L238"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+[ExpectedException(typeof(BOOSEException))]
+public void Rect_NegativeHeight_ThrowsException()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Part1_Test_AppCanvasTests_Rect_ZeroWidth_ThrowsException_" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.Rect_ZeroWidth_ThrowsException*"></a>
+
+  <h3 id="BibashShrestha77466887_Part1_Test_AppCanvasTests_Rect_ZeroWidth_ThrowsException" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.Rect_ZeroWidth_ThrowsException">
+  Rect_ZeroWidth_ThrowsException()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Part1_Test/AppCanvasTest.cs/#L227"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+[ExpectedException(typeof(BOOSEException))]
+public void Rect_ZeroWidth_ThrowsException()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Part1_Test_AppCanvasTests_Reset_RestoresDefaults_" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.Reset_RestoresDefaults*"></a>
+
+  <h3 id="BibashShrestha77466887_Part1_Test_AppCanvasTests_Reset_RestoresDefaults" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.Reset_RestoresDefaults">
+  Reset_RestoresDefaults()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Part1_Test/AppCanvasTest.cs/#L135"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+public void Reset_RestoresDefaults()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Part1_Test_AppCanvasTests_SetColour_BlueOutOfRange_ThrowsException_" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.SetColour_BlueOutOfRange_ThrowsException*"></a>
+
+  <h3 id="BibashShrestha77466887_Part1_Test_AppCanvasTests_SetColour_BlueOutOfRange_ThrowsException" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.SetColour_BlueOutOfRange_ThrowsException">
+  SetColour_BlueOutOfRange_ThrowsException()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Part1_Test/AppCanvasTest.cs/#L187"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+[ExpectedException(typeof(BOOSEException))]
+public void SetColour_BlueOutOfRange_ThrowsException()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Part1_Test_AppCanvasTests_SetColour_GreenOutOfRange_ThrowsException_" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.SetColour_GreenOutOfRange_ThrowsException*"></a>
+
+  <h3 id="BibashShrestha77466887_Part1_Test_AppCanvasTests_SetColour_GreenOutOfRange_ThrowsException" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.SetColour_GreenOutOfRange_ThrowsException">
+  SetColour_GreenOutOfRange_ThrowsException()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Part1_Test/AppCanvasTest.cs/#L179"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+[ExpectedException(typeof(BOOSEException))]
+public void SetColour_GreenOutOfRange_ThrowsException()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Part1_Test_AppCanvasTests_SetColour_RedNegative_ThrowsException_" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.SetColour_RedNegative_ThrowsException*"></a>
+
+  <h3 id="BibashShrestha77466887_Part1_Test_AppCanvasTests_SetColour_RedNegative_ThrowsException" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.SetColour_RedNegative_ThrowsException">
+  SetColour_RedNegative_ThrowsException()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Part1_Test/AppCanvasTest.cs/#L163"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+[ExpectedException(typeof(BOOSEException))]
+public void SetColour_RedNegative_ThrowsException()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Part1_Test_AppCanvasTests_SetColour_RedTooLarge_ThrowsException_" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.SetColour_RedTooLarge_ThrowsException*"></a>
+
+  <h3 id="BibashShrestha77466887_Part1_Test_AppCanvasTests_SetColour_RedTooLarge_ThrowsException" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.SetColour_RedTooLarge_ThrowsException">
+  SetColour_RedTooLarge_ThrowsException()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Part1_Test/AppCanvasTest.cs/#L171"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+[ExpectedException(typeof(BOOSEException))]
+public void SetColour_RedTooLarge_ThrowsException()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Part1_Test_AppCanvasTests_SetColour_ValidRGB_UpdatesPenColor_" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.SetColour_ValidRGB_UpdatesPenColor*"></a>
+
+  <h3 id="BibashShrestha77466887_Part1_Test_AppCanvasTests_SetColour_ValidRGB_UpdatesPenColor" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.SetColour_ValidRGB_UpdatesPenColor">
+  SetColour_ValidRGB_UpdatesPenColor()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Part1_Test/AppCanvasTest.cs/#L150"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+public void SetColour_ValidRGB_UpdatesPenColor()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Part1_Test_AppCanvasTests_Set_NegativeHeight_ThrowsException_" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.Set_NegativeHeight_ThrowsException*"></a>
+
+  <h3 id="BibashShrestha77466887_Part1_Test_AppCanvasTests_Set_NegativeHeight_ThrowsException" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.Set_NegativeHeight_ThrowsException">
+  Set_NegativeHeight_ThrowsException()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Part1_Test/AppCanvasTest.cs/#L87"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+[ExpectedException(typeof(BOOSEException))]
+public void Set_NegativeHeight_ThrowsException()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Part1_Test_AppCanvasTests_Set_NegativeWidth_ThrowsException_" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.Set_NegativeWidth_ThrowsException*"></a>
+
+  <h3 id="BibashShrestha77466887_Part1_Test_AppCanvasTests_Set_NegativeWidth_ThrowsException" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.Set_NegativeWidth_ThrowsException">
+  Set_NegativeWidth_ThrowsException()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Part1_Test/AppCanvasTest.cs/#L79"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+[ExpectedException(typeof(BOOSEException))]
+public void Set_NegativeWidth_ThrowsException()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Part1_Test_AppCanvasTests_Set_ValidDimensions_CreatesCanvas_" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.Set_ValidDimensions_CreatesCanvas*"></a>
+
+  <h3 id="BibashShrestha77466887_Part1_Test_AppCanvasTests_Set_ValidDimensions_CreatesCanvas" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.Set_ValidDimensions_CreatesCanvas">
+  Set_ValidDimensions_CreatesCanvas()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Part1_Test/AppCanvasTest.cs/#L52"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+public void Set_ValidDimensions_CreatesCanvas()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Part1_Test_AppCanvasTests_Set_ZeroHeight_ThrowsException_" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.Set_ZeroHeight_ThrowsException*"></a>
+
+  <h3 id="BibashShrestha77466887_Part1_Test_AppCanvasTests_Set_ZeroHeight_ThrowsException" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.Set_ZeroHeight_ThrowsException">
+  Set_ZeroHeight_ThrowsException()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Part1_Test/AppCanvasTest.cs/#L71"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+[ExpectedException(typeof(BOOSEException))]
+public void Set_ZeroHeight_ThrowsException()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Part1_Test_AppCanvasTests_Set_ZeroWidth_ThrowsException_" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.Set_ZeroWidth_ThrowsException*"></a>
+
+  <h3 id="BibashShrestha77466887_Part1_Test_AppCanvasTests_Set_ZeroWidth_ThrowsException" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.Set_ZeroWidth_ThrowsException">
+  Set_ZeroWidth_ThrowsException()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Part1_Test/AppCanvasTest.cs/#L63"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+[ExpectedException(typeof(BOOSEException))]
+public void Set_ZeroWidth_ThrowsException()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Part1_Test_AppCanvasTests_Setup_" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.Setup*"></a>
+
+  <h3 id="BibashShrestha77466887_Part1_Test_AppCanvasTests_Setup" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.Setup">
+  Setup()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Part1_Test/AppCanvasTest.cs/#L21"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestInitialize]
+public void Setup()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Part1_Test_AppCanvasTests_Tri_NegativeHeight_ThrowsException_" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.Tri_NegativeHeight_ThrowsException*"></a>
+
+  <h3 id="BibashShrestha77466887_Part1_Test_AppCanvasTests_Tri_NegativeHeight_ThrowsException" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.Tri_NegativeHeight_ThrowsException">
+  Tri_NegativeHeight_ThrowsException()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Part1_Test/AppCanvasTest.cs/#L260"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+[ExpectedException(typeof(BOOSEException))]
+public void Tri_NegativeHeight_ThrowsException()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Part1_Test_AppCanvasTests_Tri_ZeroWidth_ThrowsException_" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.Tri_ZeroWidth_ThrowsException*"></a>
+
+  <h3 id="BibashShrestha77466887_Part1_Test_AppCanvasTests_Tri_ZeroWidth_ThrowsException" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.Tri_ZeroWidth_ThrowsException">
+  Tri_ZeroWidth_ThrowsException()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Part1_Test/AppCanvasTest.cs/#L249"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+[ExpectedException(typeof(BOOSEException))]
+public void Tri_ZeroWidth_ThrowsException()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Part1_Test_AppCanvasTests_WriteText_BeforeSetCalled_ThrowsException_" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.WriteText_BeforeSetCalled_ThrowsException*"></a>
+
+  <h3 id="BibashShrestha77466887_Part1_Test_AppCanvasTests_WriteText_BeforeSetCalled_ThrowsException" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.WriteText_BeforeSetCalled_ThrowsException">
+  WriteText_BeforeSetCalled_ThrowsException()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Part1_Test/AppCanvasTest.cs/#L282"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+[ExpectedException(typeof(BOOSEException))]
+public void WriteText_BeforeSetCalled_ThrowsException()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Part1_Test_AppCanvasTests_WriteText_NullText_ThrowsException_" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.WriteText_NullText_ThrowsException*"></a>
+
+  <h3 id="BibashShrestha77466887_Part1_Test_AppCanvasTests_WriteText_NullText_ThrowsException" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.WriteText_NullText_ThrowsException">
+  WriteText_NullText_ThrowsException()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Part1_Test/AppCanvasTest.cs/#L271"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+[ExpectedException(typeof(ArgumentNullException))]
+public void WriteText_NullText_ThrowsException()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BibashShrestha77466887_Part1_Test_AppCanvasTests_WriteText_ValidText_Succeeds_" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.WriteText_ValidText_Succeeds*"></a>
+
+  <h3 id="BibashShrestha77466887_Part1_Test_AppCanvasTests_WriteText_ValidText_Succeeds" data-uid="BibashShrestha77466887_Part1_Test.AppCanvasTests.WriteText_ValidText_Succeeds">
+  WriteText_ValidText_Succeeds()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Part1_Test/AppCanvasTest.cs/#L290"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+public void WriteText_ValidText_Succeeds()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+          <a href="https://github.com/ASE2025repos/ase-boose-assignment-sbibash22/blob/main/BibashShrestha77466887_Assignment/BibashShrestha77466887_Part1_Test/AppCanvasTest.cs/#L15" class="edit-link">Edit this page</a>
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
